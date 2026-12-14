@@ -1,0 +1,8 @@
+target/
+.vscode/
+.idea/
+*.class
+*.mp4
+*.mv.db
+*.trace.db
+.env
